@@ -5,7 +5,15 @@ description: Propone ajustes razonables para alumnos que enfrentan barreras para
 
 # Ajustes razonables e inclusión
 
-Skill mixta: produce los ajustes del aula y orienta la ruta institucional de apoyo. El eje articulador de inclusión del Plan 2022 es su marco; los Lineamientos del PFSEE 2026 (DOF) y la operación de la USAER son su ruta oficial.
+Skill mixta: produce los ajustes del aula y orienta la ruta institucional de apoyo. El eje articulador de inclusión del Plan 2022 es su marco; los Lineamientos del PFSEE del ejercicio vigente (2026 al momento de esta redacción), cuya comprobación anual se hace con `orientador-programas`, y la operación de la USAER son su ruta oficial.
+
+## Ruta entre las tres skills de programas y trayectoria
+
+| La pregunta es… | La skill es… |
+|---|---|
+| ¿Qué es el programa y qué dice la regla del año? | `orientador-programas` |
+| ¿Qué ajuste hago con este alumno y cómo coordino con USAER? | `ajustes-razonables-inclusion` |
+| ¿Qué curso o proceso me conviene a mí? | `formacion-y-trayectoria` |
 
 ## Los ajustes del aula (producción)
 
@@ -21,7 +29,7 @@ La biblioteca técnica subordinada es `udl-barrier-anticipator` (Diseño Univers
 ## La ruta institucional (conocimiento)
 
 - **USAER:** el servicio de apoyo a la escuela regular: la skill orienta qué documentar para solicitar o dar seguimiento a la intervención (observaciones del aula, ajustes ya intentados y su resultado, evidencias), y cómo se trabaja el caso en corresponsabilidad docente–USAER–familia.
-- **PFSEE 2026:** el programa federal que fortalece los servicios de educación especial; sus lineamientos del año en curso (en la página de Reglas de Operación de la Subsecretaría) definen los apoyos disponibles.
+- **PFSEE (ejercicio vigente):** el programa federal que fortalece los servicios de educación especial; sus lineamientos del año en curso (en la página de Reglas de Operación de la Subsecretaría) definen los apoyos disponibles.
 - **Materiales:** catálogo de primaria indígena y el Libro de proyectos comunitarios diversificados para la inclusión de estudiantes sordos (vía `navegador-conaliteg-primaria`); los materiales en braille y macrotipo se confirman con la autoridad estatal, porque su catálogo específico no está verificado en la fuente oficial en línea.
 
 ## Límites duros

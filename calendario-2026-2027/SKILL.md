@@ -16,5 +16,5 @@ Skill de conocimiento. Es la dueña de las fechas del ciclo para todo el paquete
 
 ## Límites
 
-- Esta skill es del ciclo 2026-2027: al publicarse el calendario del ciclo siguiente, se crea su sucesora y ésta queda como histórico. No se "actualiza" el año en el título sin cambiar todas las fechas.
+- Esta skill es del ciclo 2026-2027: al publicarse el calendario del ciclo siguiente, se crea su sucesora y ésta queda como histórico. No se "actualiza" el año en el título sin cambiar todas las fechas. El cambio de ciclo se trabaja con la lista conjunta de [references/reapertura-de-ciclo.md](references/reapertura-de-ciclo.md), que ordena la revisión de todas las skills y referencias que comparten estas fechas y reglas.
 - Las negrillas del calendario gráfico (días conmemorativos y de reflexión) se confirman en el sitio oficial cuando una efeméride concreta se va a trabajar; `efemerides-y-jornadas` hace esa conversión a actividades.

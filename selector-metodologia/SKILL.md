@@ -1,6 +1,6 @@
 ---
 name: selector-metodologia
-description: Elige la metodología de proyecto que corresponde a un trabajo del aula entre las cuatro que sugieren las Sugerencias metodológicas de la SEP — proyectos comunitarios, indagación STEAM, aprendizaje basado en problemas y aprendizaje servicio — según el campo formativo, el tipo de problema y el escenario, y entrega su estructura de fases y momentos. Úsala cuando un docente vaya a iniciar un proyecto y necesite decidir con qué metodología trabajarlo.
+description: Elige la metodología de proyecto que corresponde a un trabajo del aula entre las cuatro asentadas en el Libro sin recetas de Fase 3 — proyectos comunitarios, indagación STEAM, aprendizaje basado en problemas y aprendizaje servicio — según el campo formativo, el tipo de problema y el escenario, y entrega su estructura de fases y momentos. Úsala cuando un docente vaya a iniciar un proyecto y necesite decidir con qué metodología trabajarlo.
 ---
 
 # Selector de metodología de proyecto
@@ -9,7 +9,7 @@ Skill mixta: conoce las cuatro metodologías que la SEP sugiere para desarrollar
 
 ## La correspondencia sugerida (no obligatoria)
 
-Las *Sugerencias metodológicas para el desarrollo de los proyectos educativos* (SEP, 2022) sugieren un abordaje metodológico por campo — sin imprimir una tabla uno a uno: el vínculo explícito del texto es STEAM con Saberes, y los demás se sostienen en la justificación de cada metodología y en su uso en los Libros sin recetas —:
+La autoridad vigente de las cuatro metodologías y sus momentos es el capítulo metodológico del *Libro sin recetas* de Fase 3 (pp. 74–86); las *Sugerencias metodológicas para el desarrollo de los proyectos educativos* (SEP, 2022) son su antecedente histórico, conservado en las referencias como fuente histórica. Ambas fuentes sugieren un abordaje metodológico por campo — sin imprimir una tabla uno a uno: el vínculo explícito del texto es STEAM con Saberes, y los demás se sostienen en la justificación de cada metodología —:
 
 | Campo formativo | Metodología sugerida | Estructura |
 |---|---|---|

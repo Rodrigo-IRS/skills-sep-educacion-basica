@@ -1,5 +1,7 @@
 # Sugerencias metodológicas para el desarrollo de los proyectos educativos — extracción fiel
 
+> **FUENTE HISTÓRICA (avance de 2022).** La versión asentada de las metodologías es el capítulo del Libro sin recetas de Fase 3 (pp. 74–86); esta extracción se conserva como antecedente y no es la autoridad vigente.
+
 **Documento fuente:** *Sugerencias metodológicas para el desarrollo de los proyectos educativos*, Secretaría de Educación Pública — insumo del Consejo Técnico Escolar, Segunda Sesión Ordinaria, ciclo escolar 2022-2023.
 
 **URL oficial (descarga directa verificada el 6 de diciembre de 2026):**
@@ -100,7 +102,7 @@ El documento: "El trabajo mediado por la metodología AS considera cinco etapas"
 
 ## 4. No verificado / salvedades
 
-1. **La tabla campo↔metodología no existe como tal en este PDF:** la correspondencia se confirma por el vínculo explícito STEAM↔Saberes y por el contenido de las justificaciones de las demás, más el uso que los Libros sin recetas hacen del mismo material. Quien cite la correspondencia debe citarla como la sugerencia de abordaje por campo del documento, no como una tabla impresa en él.
+1. **La tabla campo↔metodología no existe como tal en este PDF:** la correspondencia se confirma por el vínculo explícito STEAM↔Saberes y por el contenido de las justificaciones de las demás, más el capítulo metodológico del Libro sin recetas de Fase 3, que asienta este mismo material. Quien cite la correspondencia debe citarla como la sugerencia de abordaje por campo del documento, no como una tabla impresa en él.
 2. **Los nombres de las fases de STEAM son títulos compuestos** (la fase 1 reúne tres enunciados); se transcriben completos tal como el documento los encabeza. En la presentación paralela el documento los llama "Ciclos de aprendizaje para la educación en STEAM".
-3. El documento es un **avance en proceso de edición** (así lo declara en cada página) del contenido del libro del docente; la versión asentada de estas metodologías es la de los Libros sin recetas de cada fase, que conviene cotejar cuando se construya la skill de metodologías.
+3. El documento es un **avance en proceso de edición** (así lo declara en cada página) del contenido del libro del docente; la versión asentada de estas metodologías es el capítulo del Libro sin recetas de Fase 3 (pp. 74–86), ya cotejado contra el libro oficial el 6 de diciembre de 2026: los Libros sin recetas de las demás fases no contienen este material.
 4. No se verificó en esta extracción si existe una edición posterior y distinta de las Sugerencias como documento independiente del CTE; la localizada y descargada es la del ciclo 2022-2023 en el dominio oficial.

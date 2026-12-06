@@ -5,7 +5,15 @@ description: Explica los programas federales que tocan a la escuela primaria —
 
 # Orientador de programas
 
-Skill de conocimiento. Su fuente viva es la página de Reglas de Operación de la Subsecretaría de Educación Básica (educacionbasica.sep.gob.mx/reglas-de-operacion), que publica por año los lineamientos y reglas de cada programa: para 2026 constan, entre otros, los Lineamientos del PFSEE y del PEEI, las Reglas de Operación del PRODEP y los Lineamientos del PRONI, y para 2025 las de la Beca Universal Rita Cetina.
+Skill de conocimiento. Su fuente viva es la página de Reglas de Operación de la Subsecretaría de Educación Básica (educacionbasica.sep.gob.mx/reglas-de-operacion), que publica por año los lineamientos y reglas de cada programa: para 2026 constan, entre otros, los Lineamientos del PFSEE y del PEEI, las Reglas de Operación del PRODEP y los Lineamientos del PRONI, y para 2025 las de la Beca Universal Rita Cetina. Los datos de la Beca Rita Cetina provienen de esas Reglas de Operación 2025 — las últimas localizadas — y deben reverificarse al inicio de cada ejercicio antes de afirmarse.
+
+## Ruta entre las tres skills de programas y trayectoria
+
+| La pregunta es… | La skill es… |
+|---|---|
+| ¿Qué es el programa y qué dice la regla del año? | `orientador-programas` |
+| ¿Qué ajuste hago con este alumno y cómo coordino con USAER? | `ajustes-razonables-inclusion` |
+| ¿Qué curso o proceso me conviene a mí? | `formacion-y-trayectoria` |
 
 ## Qué explica de cada programa
 

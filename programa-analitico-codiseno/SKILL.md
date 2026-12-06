@@ -15,6 +15,10 @@ Skill de producción. Construye el Programa Analítico — el documento que cada
 4. **Columna 5 — Libros:** los proyectos de los libros de texto que abordan los contenidos elegidos, vía `navegador-conaliteg-primaria` y `vinculacion-ltg`.
 5. **Tiempo real:** la dosificación del ciclo, vía `dosificacion-anual`.
 
+## Orden de arranque (con `dosificacion-anual`)
+
+Cuando se construye desde cero, el orden es fijo: **primero** las decisiones de codiseño y la agrupación de contenidos por proyectos en esta matriz; **después** la secuenciación temporal de esos proyectos con `dosificacion-anual`; **al final** el ajuste recíproco entre ambos documentos, que se documenta con fecha (qué proyecto se movió, por qué y a qué fechas quedó). No se dosifica antes de codiseñar: sin proyectos decididos no hay nada que secuenciar.
+
 ## Cómo se construye
 
 - **Por proyectos, no por contenidos sueltos.** La unidad del Programa Analítico es el proyecto: cada fila del documento agrupa los contenidos que un proyecto trabaja, su problemática de contexto, sus ejes y sus libros.

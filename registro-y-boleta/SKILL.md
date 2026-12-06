@@ -16,7 +16,7 @@ Skill de producción. Formaliza el flujo que todo docente de educación básica 
 
 ## Tiempos
 
-El registro y la comunicación se hacen en las ventanas del calendario oficial (últimos días hábiles de noviembre y marzo, y cierre del ciclo, según el art. 8 del acuerdo); la skill trabaja hacia atrás desde esa fecha y avisa qué evidencias faltan por campo antes del cierre.
+El registro y la comunicación se hacen en las ventanas del calendario oficial (últimos días hábiles de noviembre y marzo, y cierre del ciclo, según el art. 8 del acuerdo); las fechas concretas de esas ventanas las fija la skill `calendario-2026-2027`, que es la fuente de las fechas del ciclo. La skill trabaja hacia atrás desde esa fecha y avisa qué evidencias faltan por campo antes del cierre.
 
 ## Límites
 

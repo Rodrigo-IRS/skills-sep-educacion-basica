@@ -21,6 +21,7 @@ Skill de conocimiento normativo. Su fuente es el Acuerdo número 10/09/23 (DOF, 
 2. **Sin suavizar ni endurecer.** La escala y los mínimos se dicen como son; ni se promete flexibilidad que el acuerdo no da, ni se agregan requisitos que no trae (el error clásico: exigir un porcentaje de asistencia que el acuerdo no pide).
 3. **Distingue niveles.** Varias reglas cambian entre preescolar, primaria y secundaria, y dentro de primaria entre 1.º y el resto: la respuesta siempre ubica el nivel y el grado de la pregunta.
 4. **Procedencia declarada.** El texto del acuerdo se extrajo de la impresión oficial del DOF conservada en un portal estatal, por bloqueo de acceso directo al DOF, y coincide con el índice de la nota oficial 5703099; la cita formal es Diario Oficial de la Federación, 27 de septiembre de 2023.
+5. **Disciplina de copias.** El archivo maestro del texto del acuerdo es la base de datos `sep-datos` (~/workspace/sep-datos/acuerdo-10-09-23.md). La copia en `references/` de esta skill es una **copia de ejecución**: se regenera desde el maestro cuando éste cambia y se verifica por hash (md5) contra él; no se edita directamente en la copia.
 
 ## Límites
 

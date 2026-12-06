@@ -2,7 +2,7 @@
 
 **Documento:** Programa de Estudio para la Educación Primaria: Programa Sintético de la Fase 3 (1.º y 2.º grados de primaria), Plan de Estudio 2022, Secretaría de Educación Pública.
 **Edición:** Primera edición, 2025. D.R. © Secretaría de Educación Pública, 2025. ISBN: 978-607-2605-35-0. Elaborado por la Dirección General de Desarrollo Curricular.
-**Archivo fuente y verificación:** esta extracción se cotejó token a token contra el PDF oficial de esta edición, entregado por el docente el 6 de diciembre de 2026 (`sintetico-fase3-oficial-2025.pdf`, en este directorio): cobertura del 100 % en ambas direcciones, sin diferencias sustantivas; los totales de Contenidos y PDA de la cabecera son los verificados. Se conserva además la edición 2024 descargada del dominio oficial como respaldo.
+**Archivo fuente y verificación:** esta extracción se cotejó token a token contra el PDF oficial de esta edición (`sintetico-fase3-oficial-2025.pdf`), archivado en la base de datos sep-datos y entregado por el docente el 6 de diciembre de 2026: cobertura del 100 % en ambas direcciones, sin diferencias sustantivas; los totales de Contenidos y PDA de la cabecera son los verificados. Se conserva además la edición 2024 descargada del dominio oficial como respaldo.
 
 **Nota de extracción:** los Contenidos y los PDA se transcriben literalmente de las tablas «Contenidos y Procesos de desarrollo de aprendizaje» de cada Campo formativo. Sólo se resolvieron los cortes de palabra por guion de fin de línea propios de la maquetación del PDF. Cuando un Contenido no presenta PDA para un grado en el documento (contenidos marcados por grado en el propio programa), se indica expresamente.
 

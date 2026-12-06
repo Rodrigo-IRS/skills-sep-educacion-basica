@@ -1,5 +1,7 @@
 # Calendario escolar 2026-2027 — fechas estructurales para dosificar
 
+> **Nota de copia:** la dueña de las fechas del ciclo es la skill `calendario-2026-2027`. Este archivo es una copia de trabajo para dosificar: se regenera desde la referencia de esa skill (references/calendario-del-ciclo.md) cada vez que ella cambia, y no se edita directamente aquí.
+
 Fuente: Calendario Escolar 2026-2027 oficial (Acuerdo 07/07/26, DOF 15 de julio de 2026; Boletín SEP 235; calendarioescolar.sep.gob.mx), verificado el 6 de diciembre de 2026 y cotejado ese mismo día contra la imagen oficial del calendario gráfico entregada por el docente, cotejo que resolvió las dos discrepancias que traían las síntesis secundarias (Semana Santa y comunicación del tercer periodo, ya asentadas abajo sin salvedad).
 
 - **Ciclo:** 185 días de clase, del **31 de agosto de 2026 al 9 de julio de 2027**.

@@ -1,6 +1,6 @@
 ---
 name: consulta-plan-2022
-description: Responde dudas sobre el Plan de estudio 2022 de la Nueva Escuela Mexicana (educación básica): fases de aprendizaje, campos formativos, ejes articuladores, perfil de egreso, Programa Sintético, Programa Analítico y PDA, siempre con cita de la fuente oficial. Úsala cuando un docente pregunte qué dice el Plan, qué campo o eje le corresponde a algo, o necesite ubicar un concepto del marco curricular antes de planear o evaluar.
+description: Responde dudas sobre las definiciones y la estructura del Plan de estudio 2022 de la Nueva Escuela Mexicana (educación básica): fases de aprendizaje, campos formativos, ejes articuladores, perfil de egreso, Programa Sintético, Programa Analítico y PDA, siempre con cita de la fuente oficial. Úsala cuando un docente pregunte qué dice el Plan, cómo se define un concepto del marco curricular o cómo se organiza el currículo, antes de planear o evaluar.
 ---
 
 # Consulta del Plan de estudio 2022 (Nueva Escuela Mexicana)
@@ -15,7 +15,8 @@ La estructura completa — fases, campos con sus disciplinas, los 7 ejes, los 10
 2. **Con el nivel de certeza correcto.** Lo establecido en documento oficial se afirma; lo que sólo conste en fuentes secundarias se etiqueta como tal. Nada de presentar como oficial lo que no se leyó en el documento.
 3. **Distingue los tres programas.** El Plan (el marco), el Programa Sintético (lo nacional por fase: finalidades, Contenidos y PDA) y el Programa Analítico (lo que cada escuela construye por codiseño) no son intercambiables; gran parte de las dudas docentes nacen de confundirlos.
 4. **PDA textuales no viven aquí.** Esta skill explica qué es un PDA y dónde se ubica; el texto literal de los Contenidos y PDA por fase y campo lo entrega la skill `buscador-sintetico-primaria`. Si el docente pide un PDA concreto, se deriva a esa skill en lugar de reconstruirlo de memoria.
-5. **Vigencia por sustitución.** La Nueva Escuela Mexicana nació formalmente en 2019: todo material oficial de 2019 en adelante es de su era y se considera vigente mientras ninguna norma o edición posterior lo sustituya. La fecha sola no descalifica un documento; la sustitución, sí.
+5. **La vinculación PDA–ejes no vive aquí.** La vinculación de un PDA concreto con ejes articuladores y rasgos del perfil es trabajo de `traductor-ejes-perfil`, y siempre es propuesta de codiseño, nunca correspondencia oficial: el Plan no asigna ejes a los PDA, los decide el colectivo en el Programa Analítico.
+6. **Vigencia por sustitución.** La Nueva Escuela Mexicana nació formalmente en 2019: todo material oficial de 2019 en adelante es de su era y se considera vigente mientras ninguna norma o edición posterior lo sustituya. La fecha sola no descalifica un documento; la sustitución, sí.
 
 ## Preguntas típicas que resuelve
 

@@ -7,6 +7,8 @@ description: Diseña la evaluación diagnóstica inicial de un grupo de primaria
 
 Skill de producción. Diseña el instrumento y la ruta de aplicación del diagnóstico inicial, con los PDA textuales de `buscador-sintetico-primaria`.
 
+**Regla de entrada (mutua con `diagnostico-grupo-comunidad`):** si todavía no hay evidencias levantadas, el trabajo empieza aquí — instrumento y aplicación —; si el docente ya tiene resultados en la mano, esta skill no se rehace: el documento de diagnóstico se construye en `diagnostico-grupo-comunidad`.
+
 ## Diseño
 
 1. **El piso y el horizonte.** Para cada campo se eligen: (a) PDA representativos de **salida de la fase anterior** — lo que el grado supone ya construido — y (b) los primeros PDA de la **fase del grado**, que marcan hacia dónde va el ciclo. El diagnóstico mide contra el piso; el horizonte sólo ubica.

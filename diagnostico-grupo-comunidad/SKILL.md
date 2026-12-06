@@ -7,6 +7,8 @@ description: Elabora el diagnóstico del grupo y la lectura del contexto socioed
 
 Skill de producción. Ordena y redacta el diagnóstico que alimenta la columna 2 de la matriz de codiseño (ver la skill `programa-analitico-codiseno` y su referencia): análisis del contexto socioeducativo de la escuela.
 
+**Regla de entrada (mutua con `evaluacion-diagnostica`):** este documento se construye con resultados en la mano. Si aún no hay evidencias levantadas del grupo, el trabajo empieza en `evaluacion-diagnostica` (diseño del instrumento y su aplicación) y vuelve aquí cuando existan resultados que ordenar.
+
 ## Qué cubre
 
 1. **El grupo:** composición, condiciones académicas de partida por campo formativo (qué dominan y qué no, con evidencias: evaluación diagnóstica, trabajos, observación), condiciones personales y familiares relevantes para el aprendizaje, lenguas presentes, necesidades de apoyo y subalternidades que el docente identifique (lengua, clase, género, discapacidad, etnia).
